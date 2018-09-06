@@ -22,6 +22,9 @@ DELETE: **https://shoreexam1.herokuapp.com/users/userid**
 4. Find user 
 GET: **https://shoreexam1.herokuapp.com/users/userid**
 
+![Find user](https://github.com/aaronapigo/fullstackleaddeveloper/blob/master/Screenshot/e2_findUser.png)
 
 5. Update user
 POST: **https://shoreexam1.herokuapp.com/users/userid**
+
+![Update user](https://github.com/aaronapigo/fullstackleaddeveloper/blob/master/Screenshot/e2_updateUser.png)
